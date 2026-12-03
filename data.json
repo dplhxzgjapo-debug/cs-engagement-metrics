@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T01:46:16Z",
+  "updated_at": "2026-12-03T06:42:25Z",
   "source": "yakkun.com + champs.pokedb.tokyo",
   "format": "singles",
   "pokemon": [
@@ -83,26 +83,25 @@
     },
     {
       "rank": 4,
-      "name": "ミミッキュ",
+      "name": "メガグソクムシャ",
       "types": [
-        "ghost",
-        "fairy"
+        "bug",
+        "steel"
       ],
       "stats": {
-        "hp": 55,
-        "atk": 90,
-        "def": 80,
-        "spa": 50,
-        "spd": 105,
-        "spe": 96
+        "hp": 75,
+        "atk": 150,
+        "def": 175,
+        "spa": 70,
+        "spd": 120,
+        "spe": 40
       },
       "abilities": [
-        "ばけのかわ",
-        "ばけのかわ"
+        "かたいツメ",
+        "かたいツメ"
       ],
       "moves_mentioned": [
-        "つるぎのまい",
-        "かげうち"
+        "であいがしら"
       ]
     },
     {
@@ -133,6 +132,30 @@
     },
     {
       "rank": 6,
+      "name": "ミミッキュ",
+      "types": [
+        "ghost",
+        "fairy"
+      ],
+      "stats": {
+        "hp": 55,
+        "atk": 90,
+        "def": 80,
+        "spa": 50,
+        "spd": 105,
+        "spe": 96
+      },
+      "abilities": [
+        "ばけのかわ",
+        "ばけのかわ"
+      ],
+      "moves_mentioned": [
+        "つるぎのまい",
+        "かげうち"
+      ]
+    },
+    {
+      "rank": 7,
       "name": "メガルカリオZ",
       "types": [
         "fighting",
@@ -152,29 +175,6 @@
       ],
       "moves_mentioned": [
         "わるだくみ"
-      ]
-    },
-    {
-      "rank": 7,
-      "name": "メガグソクムシャ",
-      "types": [
-        "bug",
-        "steel"
-      ],
-      "stats": {
-        "hp": 75,
-        "atk": 150,
-        "def": 175,
-        "spa": 70,
-        "spd": 120,
-        "spe": 40
-      },
-      "abilities": [
-        "かたいツメ",
-        "かたいツメ"
-      ],
-      "moves_mentioned": [
-        "であいがしら"
       ]
     },
     {
@@ -204,6 +204,30 @@
     },
     {
       "rank": 9,
+      "name": "メガボーマンダ",
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "stats": {
+        "hp": 95,
+        "atk": 145,
+        "def": 130,
+        "spa": 120,
+        "spd": 90,
+        "spe": 120
+      },
+      "abilities": [
+        "スカイスキン"
+      ],
+      "moves_mentioned": [
+        "かえんほうしゃ",
+        "だいもんじ",
+        "りゅうのまい"
+      ]
+    },
+    {
+      "rank": 10,
       "name": "イダイトウ♂",
       "types": [
         "water",
@@ -227,30 +251,6 @@
         "おはかまいり",
         "ウェーブタックル",
         "アクアジェット"
-      ]
-    },
-    {
-      "rank": 10,
-      "name": "メガボーマンダ",
-      "types": [
-        "dragon",
-        "flying"
-      ],
-      "stats": {
-        "hp": 95,
-        "atk": 145,
-        "def": 130,
-        "spa": 120,
-        "spd": 90,
-        "spe": 120
-      },
-      "abilities": [
-        "スカイスキン"
-      ],
-      "moves_mentioned": [
-        "かえんほうしゃ",
-        "だいもんじ",
-        "りゅうのまい"
       ]
     },
     {
@@ -497,29 +497,6 @@
     },
     {
       "rank": 21,
-      "name": "エースバーン",
-      "types": [
-        "fire"
-      ],
-      "stats": {
-        "hp": 80,
-        "atk": 116,
-        "def": 75,
-        "spa": 65,
-        "spd": 75,
-        "spe": 119
-      },
-      "abilities": [
-        "もうか",
-        "リベロ",
-        "リベロ"
-      ],
-      "moves_mentioned": [
-        "とんぼがえり"
-      ]
-    },
-    {
-      "rank": 22,
       "name": "ブラッキー",
       "types": [
         "dark"
@@ -540,6 +517,29 @@
         "イカサマ",
         "ちょうはつ",
         "アンコール"
+      ]
+    },
+    {
+      "rank": 22,
+      "name": "エースバーン",
+      "types": [
+        "fire"
+      ],
+      "stats": {
+        "hp": 80,
+        "atk": 116,
+        "def": 75,
+        "spa": 65,
+        "spd": 75,
+        "spe": 119
+      },
+      "abilities": [
+        "もうか",
+        "リベロ",
+        "リベロ"
+      ],
+      "moves_mentioned": [
+        "とんぼがえり"
       ]
     },
     {
@@ -568,29 +568,6 @@
     },
     {
       "rank": 24,
-      "name": "ゲッコウガ",
-      "types": [
-        "water",
-        "dark"
-      ],
-      "stats": {
-        "hp": 72,
-        "atk": 95,
-        "def": 67,
-        "spa": 103,
-        "spd": 71,
-        "spe": 122
-      },
-      "abilities": [
-        "げきりゅう",
-        "へんげんじざい",
-        "へんげんじざい",
-        "げきりゅう"
-      ],
-      "moves_mentioned": []
-    },
-    {
-      "rank": 25,
       "name": "メガバシャーモ",
       "types": [
         "fire",
@@ -616,7 +593,30 @@
       ]
     },
     {
-      "rank": 40,
+      "rank": 25,
+      "name": "ゲッコウガ",
+      "types": [
+        "water",
+        "dark"
+      ],
+      "stats": {
+        "hp": 72,
+        "atk": 95,
+        "def": 67,
+        "spa": 103,
+        "spd": 71,
+        "spe": 122
+      },
+      "abilities": [
+        "げきりゅう",
+        "へんげんじざい",
+        "へんげんじざい",
+        "げきりゅう"
+      ],
+      "moves_mentioned": []
+    },
+    {
+      "rank": 41,
       "name": "メガフラエッテ",
       "types": [
         "fairy"
@@ -1316,6 +1316,27 @@
       "ghost": false
     },
     {
+      "name": "ブーピッグ",
+      "types": [
+        "psychic"
+      ],
+      "spe_base": 80,
+      "spe_max": 145,
+      "cat": "spe_atk",
+      "ghost": false
+    },
+    {
+      "name": "フライゴン",
+      "types": [
+        "ground",
+        "dragon"
+      ],
+      "spe_base": 100,
+      "spe_max": 167,
+      "cat": "phy_atk",
+      "ghost": false
+    },
+    {
       "name": "チルタリス",
       "types": [
         "dragon",
@@ -1324,6 +1345,26 @@
       "spe_base": 80,
       "spe_max": 145,
       "cat": "support",
+      "ghost": false
+    },
+    {
+      "name": "ザングース",
+      "types": [
+        "normal"
+      ],
+      "spe_base": 90,
+      "spe_max": 156,
+      "cat": "phy_atk",
+      "ghost": false
+    },
+    {
+      "name": "ハブネーク",
+      "types": [
+        "poison"
+      ],
+      "spe_base": 65,
+      "spe_max": 128,
+      "cat": "phy_atk",
       "ghost": false
     },
     {
@@ -1343,6 +1384,16 @@
       ],
       "spe_base": 70,
       "spe_max": 134,
+      "cat": "phy_atk",
+      "ghost": false
+    },
+    {
+      "name": "カクレオン",
+      "types": [
+        "normal"
+      ],
+      "spe_base": 40,
+      "spe_max": 101,
       "cat": "phy_atk",
       "ghost": false
     },
@@ -1406,6 +1457,58 @@
       "spe_base": 70,
       "spe_max": 134,
       "cat": "wall",
+      "ghost": false
+    },
+    {
+      "name": "レジロック",
+      "types": [
+        "rock"
+      ],
+      "spe_base": 50,
+      "spe_max": 112,
+      "cat": "wall",
+      "ghost": false
+    },
+    {
+      "name": "レジアイス",
+      "types": [
+        "ice"
+      ],
+      "spe_base": 50,
+      "spe_max": 112,
+      "cat": "wall",
+      "ghost": false
+    },
+    {
+      "name": "レジスチル",
+      "types": [
+        "steel"
+      ],
+      "spe_base": 50,
+      "spe_max": 112,
+      "cat": "wall",
+      "ghost": false
+    },
+    {
+      "name": "ラティアス",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "spe_base": 110,
+      "spe_max": 178,
+      "cat": "wall",
+      "ghost": false
+    },
+    {
+      "name": "ラティオス",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "spe_base": 110,
+      "spe_max": 178,
+      "cat": "spe_atk",
       "ghost": false
     },
     {
@@ -1634,6 +1737,16 @@
       "ghost": false
     },
     {
+      "name": "ポリゴンZ",
+      "types": [
+        "normal"
+      ],
+      "spe_base": 90,
+      "spe_max": 156,
+      "cat": "spe_atk",
+      "ghost": false
+    },
+    {
       "name": "エルレイド",
       "types": [
         "psychic",
@@ -1719,6 +1832,27 @@
       "spe_base": 86,
       "spe_max": 151,
       "cat": "spe_atk",
+      "ghost": false
+    },
+    {
+      "name": "ヒードラン",
+      "types": [
+        "fire",
+        "steel"
+      ],
+      "spe_base": 77,
+      "spe_max": 141,
+      "cat": "wall",
+      "ghost": false
+    },
+    {
+      "name": "レジギガス",
+      "types": [
+        "normal"
+      ],
+      "spe_base": 100,
+      "spe_max": 167,
+      "cat": "wall",
       "ghost": false
     },
     {
@@ -1980,6 +2114,16 @@
       "ghost": false
     },
     {
+      "name": "フリージオ",
+      "types": [
+        "ice"
+      ],
+      "spe_base": 105,
+      "spe_max": 172,
+      "cat": "support",
+      "ghost": false
+    },
+    {
       "name": "マッギョ",
       "types": [
         "ground",
@@ -2024,6 +2168,39 @@
       "ghost": false
     },
     {
+      "name": "コバルオン",
+      "types": [
+        "steel",
+        "fighting"
+      ],
+      "spe_base": 108,
+      "spe_max": 176,
+      "cat": "wall",
+      "ghost": false
+    },
+    {
+      "name": "テラキオン",
+      "types": [
+        "rock",
+        "fighting"
+      ],
+      "spe_base": 108,
+      "spe_max": 176,
+      "cat": "phy_atk",
+      "ghost": false
+    },
+    {
+      "name": "ビリジオン",
+      "types": [
+        "grass",
+        "fighting"
+      ],
+      "spe_base": 108,
+      "spe_max": 176,
+      "cat": "wall",
+      "ghost": false
+    },
+    {
       "name": "ブリガロン",
       "types": [
         "grass",
@@ -2042,6 +2219,17 @@
       ],
       "spe_base": 104,
       "spe_max": 171,
+      "cat": "spe_atk",
+      "ghost": false
+    },
+    {
+      "name": "ゲッコウガ",
+      "types": [
+        "water",
+        "dark"
+      ],
+      "spe_base": 122,
+      "spe_max": 191,
       "cat": "spe_atk",
       "ghost": false
     },
@@ -2757,6 +2945,26 @@
       "ghost": true
     },
     {
+      "name": "レジエレキ",
+      "types": [
+        "electric"
+      ],
+      "spe_base": 200,
+      "spe_max": 277,
+      "cat": "phy_atk",
+      "ghost": false
+    },
+    {
+      "name": "レジドラゴ",
+      "types": [
+        "dragon"
+      ],
+      "spe_base": 80,
+      "spe_max": 145,
+      "cat": "phy_atk",
+      "ghost": false
+    },
+    {
       "name": "アヤシシ",
       "types": [
         "normal",
@@ -2951,6 +3159,17 @@
       "ghost": false
     },
     {
+      "name": "タギングル",
+      "types": [
+        "poison",
+        "normal"
+      ],
+      "spe_base": 110,
+      "spe_max": 178,
+      "cat": "phy_atk",
+      "ghost": false
+    },
+    {
       "name": "スコヴィラン",
       "types": [
         "grass",
@@ -3012,6 +3231,38 @@
       "spe_max": 132,
       "cat": "phy_atk",
       "ghost": true
+    },
+    {
+      "name": "カラミンゴ",
+      "types": [
+        "flying",
+        "fighting"
+      ],
+      "spe_base": 90,
+      "spe_max": 156,
+      "cat": "phy_atk",
+      "ghost": false
+    },
+    {
+      "name": "ヘイラッシャ",
+      "types": [
+        "water"
+      ],
+      "spe_base": 35,
+      "spe_max": 95,
+      "cat": "phy_atk",
+      "ghost": false
+    },
+    {
+      "name": "シャリタツ",
+      "types": [
+        "dragon",
+        "water"
+      ],
+      "spe_base": 82,
+      "spe_max": 147,
+      "cat": "spe_atk",
+      "ghost": false
     },
     {
       "name": "コノヨザル",
@@ -3957,6 +4208,42 @@
       "ghost": false
     },
     {
+      "name": "メガラティアス",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "spe_base": 110,
+      "spe_max": 178,
+      "stats": {
+        "hp": 80,
+        "atk": 100,
+        "def": 120,
+        "spa": 140,
+        "spd": 150,
+        "spe": 110
+      },
+      "ghost": false
+    },
+    {
+      "name": "メガラティオス",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "spe_base": 110,
+      "spe_max": 178,
+      "stats": {
+        "hp": 80,
+        "atk": 130,
+        "def": 100,
+        "spa": 160,
+        "spd": 120,
+        "spe": 110
+      },
+      "ghost": false
+    },
+    {
       "name": "メガムクホーク",
       "types": [
         "fighting",
@@ -4116,6 +4403,24 @@
         "spe": 120
       },
       "ghost": true
+    },
+    {
+      "name": "メガヒードラン",
+      "types": [
+        "fire",
+        "steel"
+      ],
+      "spe_base": 67,
+      "spe_max": 130,
+      "stats": {
+        "hp": 91,
+        "atk": 120,
+        "def": 106,
+        "spa": 175,
+        "spd": 141,
+        "spe": 67
+      },
+      "ghost": false
     },
     {
       "name": "メガエンブオー",
@@ -4559,6 +4864,24 @@
         "spa": 150,
         "spd": 96,
         "spe": 101
+      },
+      "ghost": false
+    },
+    {
+      "name": "メガシャリタツ",
+      "types": [
+        "dragon",
+        "water"
+      ],
+      "spe_base": 92,
+      "spe_max": 158,
+      "stats": {
+        "hp": 68,
+        "atk": 65,
+        "def": 90,
+        "spa": 135,
+        "spd": 125,
+        "spe": 92
       },
       "ghost": false
     },
@@ -6936,7 +7259,7 @@
     }
   ],
   "pokedb_debug": {
-    "singles_html_len": 263177,
+    "singles_html_len": 263547,
     "has_tr": 0,
     "has_pokemon_show_link": 235,
     "has_table": 0,
