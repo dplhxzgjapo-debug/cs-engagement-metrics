@@ -1,10 +1,59 @@
 {
-  "updated_at": "2026-12-03T06:42:25Z",
+  "updated_at": "2026-12-04T14:32:48Z",
   "source": "yakkun.com + champs.pokedb.tokyo",
   "format": "singles",
   "pokemon": [
     {
       "rank": 1,
+      "name": "アシレーヌ",
+      "types": [
+        "water",
+        "fairy"
+      ],
+      "stats": {
+        "hp": 80,
+        "atk": 74,
+        "def": 74,
+        "spa": 126,
+        "spd": 116,
+        "spe": 60
+      },
+      "abilities": [
+        "げきりゅう",
+        "うるおいボイス"
+      ],
+      "moves_mentioned": [
+        "クイックターン",
+        "アクアジェット",
+        "めいそう",
+        "アンコール"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "メガグソクムシャ",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "stats": {
+        "hp": 75,
+        "atk": 150,
+        "def": 175,
+        "spa": 70,
+        "spd": 120,
+        "spe": 40
+      },
+      "abilities": [
+        "かたいツメ",
+        "かたいツメ"
+      ],
+      "moves_mentioned": [
+        "であいがしら"
+      ]
+    },
+    {
+      "rank": 3,
       "name": "ガブリアス",
       "types": [
         "dragon",
@@ -32,178 +81,71 @@
       ]
     },
     {
-      "rank": 2,
-      "name": "アシレーヌ",
-      "types": [
-        "water",
-        "fairy"
-      ],
-      "stats": {
-        "hp": 80,
-        "atk": 74,
-        "def": 74,
-        "spa": 126,
-        "spd": 116,
-        "spe": 60
-      },
-      "abilities": [
-        "げきりゅう",
-        "うるおいボイス"
-      ],
-      "moves_mentioned": [
-        "クイックターン",
-        "アクアジェット",
-        "めいそう",
-        "アンコール"
-      ]
-    },
-    {
-      "rank": 3,
-      "name": "カバルドン",
-      "types": [
-        "ground"
-      ],
-      "stats": {
-        "hp": 108,
-        "atk": 112,
-        "def": 118,
-        "spa": 68,
-        "spd": 72,
-        "spe": 47
-      },
-      "abilities": [
-        "すなおこし",
-        "すなのちから",
-        "すなおこし"
-      ],
-      "moves_mentioned": [
-        "あくび",
-        "ステルスロック"
-      ]
-    },
-    {
       "rank": 4,
-      "name": "メガグソクムシャ",
+      "name": "ヒードラン",
       "types": [
-        "bug",
+        "fire",
         "steel"
       ],
       "stats": {
-        "hp": 75,
-        "atk": 150,
-        "def": 175,
-        "spa": 70,
-        "spd": 120,
-        "spe": 40
+        "hp": 91,
+        "atk": 90,
+        "def": 106,
+        "spa": 130,
+        "spd": 106,
+        "spe": 77
       },
       "abilities": [
-        "かたいツメ",
-        "かたいツメ"
+        "もらいび",
+        "ほのおのからだ"
       ],
-      "moves_mentioned": [
-        "であいがしら"
-      ]
+      "moves_mentioned": []
     },
     {
       "rank": 5,
-      "name": "ブリジュラス",
+      "name": "ラティオス",
       "types": [
-        "steel",
-        "dragon"
+        "dragon",
+        "psychic"
       ],
       "stats": {
-        "hp": 90,
-        "atk": 105,
-        "def": 130,
-        "spa": 125,
-        "spd": 65,
-        "spe": 85
+        "hp": 80,
+        "atk": 90,
+        "def": 80,
+        "spa": 130,
+        "spd": 110,
+        "spe": 110
       },
       "abilities": [
-        "じきゅうりょく",
-        "がんじょう",
-        "すじがねいり",
-        "じきゅうりょく"
+        "ふゆう"
       ],
-      "moves_mentioned": [
-        "ステルスロック",
-        "でんじは"
-      ]
+      "moves_mentioned": []
     },
     {
       "rank": 6,
-      "name": "ミミッキュ",
+      "name": "ゴリランダー",
       "types": [
-        "ghost",
-        "fairy"
+        "grass"
       ],
       "stats": {
-        "hp": 55,
-        "atk": 90,
-        "def": 80,
-        "spa": 50,
-        "spd": 105,
-        "spe": 96
+        "hp": 100,
+        "atk": 125,
+        "def": 90,
+        "spa": 60,
+        "spd": 70,
+        "spe": 85
       },
       "abilities": [
-        "ばけのかわ",
-        "ばけのかわ"
+        "しんりょく",
+        "グラスメイカー"
       ],
       "moves_mentioned": [
-        "つるぎのまい",
-        "かげうち"
+        "はたきおとす",
+        "とんぼがえり"
       ]
     },
     {
       "rank": 7,
-      "name": "メガルカリオZ",
-      "types": [
-        "fighting",
-        "steel"
-      ],
-      "stats": {
-        "hp": 70,
-        "atk": 100,
-        "def": 70,
-        "spa": 164,
-        "spd": 70,
-        "spe": 151
-      },
-      "abilities": [
-        "はどうのぼうご",
-        "はどうのぼうご"
-      ],
-      "moves_mentioned": [
-        "わるだくみ"
-      ]
-    },
-    {
-      "rank": 8,
-      "name": "メガリザードンY",
-      "types": [
-        "fire",
-        "flying"
-      ],
-      "stats": {
-        "hp": 78,
-        "atk": 104,
-        "def": 78,
-        "spa": 159,
-        "spd": 115,
-        "spe": 100
-      },
-      "abilities": [
-        "ひでり",
-        "ひでり"
-      ],
-      "moves_mentioned": [
-        "にほんばれ",
-        "ソーラービーム",
-        "ステルスロック"
-      ]
-    },
-    {
-      "rank": 9,
       "name": "メガボーマンダ",
       "types": [
         "dragon",
@@ -227,34 +169,51 @@
       ]
     },
     {
-      "rank": 10,
-      "name": "イダイトウ♂",
+      "rank": 8,
+      "name": "メガラティアス",
       "types": [
-        "water",
-        "ghost"
+        "dragon",
+        "psychic"
       ],
       "stats": {
-        "hp": 120,
-        "atk": 112,
-        "def": 65,
-        "spa": 80,
-        "spd": 75,
-        "spe": 78
+        "hp": 80,
+        "atk": 100,
+        "def": 120,
+        "spa": 140,
+        "spd": 150,
+        "spe": 110
       },
       "abilities": [
-        "すいすい",
-        "てきおうりょく",
-        "かたやぶり",
-        "てきおうりょく"
+        "ふゆう"
+      ],
+      "moves_mentioned": []
+    },
+    {
+      "rank": 9,
+      "name": "カバルドン",
+      "types": [
+        "ground"
+      ],
+      "stats": {
+        "hp": 108,
+        "atk": 112,
+        "def": 118,
+        "spa": 68,
+        "spd": 72,
+        "spe": 47
+      },
+      "abilities": [
+        "すなおこし",
+        "すなのちから",
+        "すなおこし"
       ],
       "moves_mentioned": [
-        "おはかまいり",
-        "ウェーブタックル",
-        "アクアジェット"
+        "あくび",
+        "ステルスロック"
       ]
     },
     {
-      "rank": 11,
+      "rank": 10,
       "name": "マスカーニャ",
       "types": [
         "grass",
@@ -281,32 +240,197 @@
       ]
     },
     {
-      "rank": 12,
-      "name": "サーフゴー",
+      "rank": 11,
+      "name": "ミミッキュ",
       "types": [
-        "steel",
-        "ghost"
+        "ghost",
+        "fairy"
       ],
       "stats": {
-        "hp": 87,
-        "atk": 60,
-        "def": 95,
-        "spa": 133,
-        "spd": 91,
-        "spe": 84
+        "hp": 55,
+        "atk": 90,
+        "def": 80,
+        "spa": 50,
+        "spd": 105,
+        "spe": 96
       },
       "abilities": [
-        "おうごんのからだ",
-        "おうごんのからだ"
+        "ばけのかわ",
+        "ばけのかわ"
       ],
       "moves_mentioned": [
-        "シャドーボール",
-        "ゴールドラッシュ",
-        "トリック"
+        "つるぎのまい",
+        "かげうち"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "ブリジュラス",
+      "types": [
+        "steel",
+        "dragon"
+      ],
+      "stats": {
+        "hp": 90,
+        "atk": 105,
+        "def": 130,
+        "spa": 125,
+        "spd": 65,
+        "spe": 85
+      },
+      "abilities": [
+        "じきゅうりょく",
+        "がんじょう",
+        "すじがねいり",
+        "じきゅうりょく"
+      ],
+      "moves_mentioned": [
+        "ステルスロック",
+        "でんじは"
       ]
     },
     {
       "rank": 13,
+      "name": "カイリュー",
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "stats": {
+        "hp": 91,
+        "atk": 134,
+        "def": 95,
+        "spa": 100,
+        "spd": 100,
+        "spe": 80
+      },
+      "abilities": [
+        "せいしんりょく",
+        "マルチスケイル",
+        "マルチスケイル"
+      ],
+      "moves_mentioned": [
+        "しんそく"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "イダイトウ♂",
+      "types": [
+        "water",
+        "ghost"
+      ],
+      "stats": {
+        "hp": 120,
+        "atk": 112,
+        "def": 65,
+        "spa": 80,
+        "spd": 75,
+        "spe": 78
+      },
+      "abilities": [
+        "すいすい",
+        "てきおうりょく",
+        "かたやぶり",
+        "てきおうりょく"
+      ],
+      "moves_mentioned": [
+        "おはかまいり",
+        "ウェーブタックル",
+        "アクアジェット"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "グライオン",
+      "types": [
+        "ground",
+        "flying"
+      ],
+      "stats": {
+        "hp": 75,
+        "atk": 95,
+        "def": 125,
+        "spa": 45,
+        "spd": 75,
+        "spe": 95
+      },
+      "abilities": [
+        "かいりきバサミ",
+        "すながくれ",
+        "ポイズンヒール"
+      ],
+      "moves_mentioned": []
+    },
+    {
+      "rank": 16,
+      "name": "レジエレキ",
+      "types": [
+        "electric"
+      ],
+      "stats": {
+        "hp": 80,
+        "atk": 100,
+        "def": 50,
+        "spa": 100,
+        "spd": 50,
+        "spe": 200
+      },
+      "abilities": [
+        "トランジスタ"
+      ],
+      "moves_mentioned": []
+    },
+    {
+      "rank": 17,
+      "name": "メガルカリオZ",
+      "types": [
+        "fighting",
+        "steel"
+      ],
+      "stats": {
+        "hp": 70,
+        "atk": 100,
+        "def": 70,
+        "spa": 164,
+        "spd": 70,
+        "spe": 151
+      },
+      "abilities": [
+        "はどうのぼうご",
+        "はどうのぼうご"
+      ],
+      "moves_mentioned": [
+        "わるだくみ"
+      ]
+    },
+    {
+      "rank": 18,
+      "name": "メガリザードンY",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "stats": {
+        "hp": 78,
+        "atk": 104,
+        "def": 78,
+        "spa": 159,
+        "spd": 115,
+        "spe": 100
+      },
+      "abilities": [
+        "ひでり",
+        "ひでり"
+      ],
+      "moves_mentioned": [
+        "にほんばれ",
+        "ソーラービーム",
+        "ステルスロック"
+      ]
+    },
+    {
+      "rank": 19,
       "name": "アーマーガア",
       "types": [
         "flying",
@@ -333,30 +457,60 @@
       ]
     },
     {
-      "rank": 14,
-      "name": "メガカイリュー",
+      "rank": 20,
+      "name": "ゲッコウガ(きずなへんげ)",
+      "types": [],
+      "stats": {},
+      "abilities": [],
+      "moves_mentioned": []
+    },
+    {
+      "rank": 21,
+      "name": "ヘイラッシャ",
       "types": [
-        "dragon",
+        "water"
+      ],
+      "stats": {
+        "hp": 150,
+        "atk": 100,
+        "def": 115,
+        "spa": 65,
+        "spd": 65,
+        "spe": 35
+      },
+      "abilities": [
+        "てんねん",
+        "どんかん",
+        "みずのベール"
+      ],
+      "moves_mentioned": []
+    },
+    {
+      "rank": 22,
+      "name": "ギャラドス",
+      "types": [
+        "water",
         "flying"
       ],
       "stats": {
-        "hp": 91,
-        "atk": 124,
-        "def": 115,
-        "spa": 145,
-        "spd": 125,
-        "spe": 100
+        "hp": 95,
+        "atk": 125,
+        "def": 79,
+        "spa": 60,
+        "spd": 100,
+        "spe": 81
       },
       "abilities": [
-        "マルチスケイル"
+        "いかく",
+        "じしんかじょう",
+        "いかく"
       ],
       "moves_mentioned": [
-        "りゅうせいぐん",
-        "しんそく"
+        "りゅうのまい"
       ]
     },
     {
-      "rank": 15,
+      "rank": 23,
       "name": "セグレイブ",
       "types": [
         "dragon",
@@ -380,7 +534,7 @@
       ]
     },
     {
-      "rank": 16,
+      "rank": 24,
       "name": "メガメタグロス",
       "types": [
         "steel",
@@ -403,217 +557,29 @@
       ]
     },
     {
-      "rank": 17,
-      "name": "ゴリランダー",
-      "types": [
-        "grass"
-      ],
-      "stats": {
-        "hp": 100,
-        "atk": 125,
-        "def": 90,
-        "spa": 60,
-        "spd": 70,
-        "spe": 85
-      },
-      "abilities": [
-        "しんりょく",
-        "グラスメイカー"
-      ],
-      "moves_mentioned": [
-        "はたきおとす",
-        "とんぼがえり"
-      ]
-    },
-    {
-      "rank": 18,
-      "name": "メガギャラドス",
-      "types": [
-        "water",
-        "dark"
-      ],
-      "stats": {
-        "hp": 95,
-        "atk": 155,
-        "def": 109,
-        "spa": 70,
-        "spd": 130,
-        "spe": 81
-      },
-      "abilities": [
-        "かたやぶり",
-        "かたやぶり"
-      ],
-      "moves_mentioned": [
-        "りゅうのまい"
-      ]
-    },
-    {
-      "rank": 19,
-      "name": "イエッサン♂",
-      "types": [
-        "psychic",
-        "normal"
-      ],
-      "stats": {
-        "hp": 60,
-        "atk": 65,
-        "def": 55,
-        "spa": 105,
-        "spd": 95,
-        "spe": 95
-      },
-      "abilities": [
-        "せいしんりょく",
-        "シンクロ",
-        "サイコメイカー"
-      ],
-      "moves_mentioned": []
-    },
-    {
-      "rank": 20,
-      "name": "キラフロル",
-      "types": [
-        "rock",
-        "poison"
-      ],
-      "stats": {
-        "hp": 83,
-        "atk": 55,
-        "def": 90,
-        "spa": 130,
-        "spd": 81,
-        "spe": 86
-      },
-      "abilities": [
-        "どくげしょう",
-        "ふしょく",
-        "どくげしょう"
-      ],
-      "moves_mentioned": [
-        "ステルスロック",
-        "どくびし"
-      ]
-    },
-    {
-      "rank": 21,
-      "name": "ブラッキー",
-      "types": [
-        "dark"
-      ],
-      "stats": {
-        "hp": 95,
-        "atk": 65,
-        "def": 110,
-        "spa": 60,
-        "spd": 130,
-        "spe": 65
-      },
-      "abilities": [
-        "シンクロ",
-        "せいしんりょく"
-      ],
-      "moves_mentioned": [
-        "イカサマ",
-        "ちょうはつ",
-        "アンコール"
-      ]
-    },
-    {
-      "rank": 22,
-      "name": "エースバーン",
-      "types": [
-        "fire"
-      ],
-      "stats": {
-        "hp": 80,
-        "atk": 116,
-        "def": 75,
-        "spa": 65,
-        "spd": 75,
-        "spe": 119
-      },
-      "abilities": [
-        "もうか",
-        "リベロ",
-        "リベロ"
-      ],
-      "moves_mentioned": [
-        "とんぼがえり"
-      ]
-    },
-    {
-      "rank": 23,
-      "name": "ウォッシュロトム",
-      "types": [
-        "electric",
-        "water"
-      ],
-      "stats": {
-        "hp": 50,
-        "atk": 65,
-        "def": 107,
-        "spa": 105,
-        "spd": 107,
-        "spe": 86
-      },
-      "abilities": [
-        "ふゆう",
-        "ふゆう"
-      ],
-      "moves_mentioned": [
-        "おにび",
-        "ボルトチェンジ"
-      ]
-    },
-    {
-      "rank": 24,
-      "name": "メガバシャーモ",
-      "types": [
-        "fire",
-        "fighting"
-      ],
-      "stats": {
-        "hp": 80,
-        "atk": 160,
-        "def": 80,
-        "spa": 130,
-        "spd": 80,
-        "spe": 100
-      },
-      "abilities": [
-        "かそく",
-        "かそく"
-      ],
-      "moves_mentioned": [
-        "フレアドライブ",
-        "インファイト",
-        "つるぎのまい",
-        "かみなりパンチ"
-      ]
-    },
-    {
       "rank": 25,
-      "name": "ゲッコウガ",
+      "name": "サーフゴー",
       "types": [
-        "water",
-        "dark"
+        "steel",
+        "ghost"
       ],
       "stats": {
-        "hp": 72,
-        "atk": 95,
-        "def": 67,
-        "spa": 103,
-        "spd": 71,
-        "spe": 122
+        "hp": 87,
+        "atk": 60,
+        "def": 95,
+        "spa": 133,
+        "spd": 91,
+        "spe": 84
       },
       "abilities": [
-        "げきりゅう",
-        "へんげんじざい",
-        "へんげんじざい",
-        "げきりゅう"
+        "おうごんのからだ",
+        "おうごんのからだ"
       ],
-      "moves_mentioned": []
+      "moves_mentioned": [
+        "シャドーボール",
+        "ゴールドラッシュ",
+        "トリック"
+      ]
     },
     {
       "rank": 41,
@@ -2219,17 +2185,6 @@
       ],
       "spe_base": 104,
       "spe_max": 171,
-      "cat": "spe_atk",
-      "ghost": false
-    },
-    {
-      "name": "ゲッコウガ",
-      "types": [
-        "water",
-        "dark"
-      ],
-      "spe_base": 122,
-      "spe_max": 191,
       "cat": "spe_atk",
       "ghost": false
     },
