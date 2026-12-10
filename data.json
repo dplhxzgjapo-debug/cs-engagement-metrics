@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T20:18:40Z",
+  "updated_at": "2026-12-10T22:13:13Z",
   "source": "yakkun.com + champs.pokedb.tokyo",
   "format": "singles",
   "pokemon": [
@@ -369,28 +369,6 @@
     },
     {
       "rank": 16,
-      "name": "グライオン",
-      "types": [
-        "ground",
-        "flying"
-      ],
-      "stats": {
-        "hp": 75,
-        "atk": 95,
-        "def": 125,
-        "spa": 45,
-        "spd": 75,
-        "spe": 95
-      },
-      "abilities": [
-        "かいりきバサミ",
-        "すながくれ",
-        "ポイズンヒール"
-      ],
-      "moves_mentioned": []
-    },
-    {
-      "rank": 17,
       "name": "メガリザードンY",
       "types": [
         "fire",
@@ -413,6 +391,28 @@
         "ソーラービーム",
         "ステルスロック"
       ]
+    },
+    {
+      "rank": 17,
+      "name": "グライオン",
+      "types": [
+        "ground",
+        "flying"
+      ],
+      "stats": {
+        "hp": 75,
+        "atk": 95,
+        "def": 125,
+        "spa": 45,
+        "spd": 75,
+        "spe": 95
+      },
+      "abilities": [
+        "かいりきバサミ",
+        "すながくれ",
+        "ポイズンヒール"
+      ],
+      "moves_mentioned": []
     },
     {
       "rank": 18,
@@ -507,6 +507,60 @@
     },
     {
       "rank": 22,
+      "name": "ゲッコウガ(きずなへんげ)",
+      "types": [],
+      "stats": {},
+      "abilities": [],
+      "moves_mentioned": []
+    },
+    {
+      "rank": 23,
+      "name": "メガメタグロス",
+      "types": [
+        "steel",
+        "psychic"
+      ],
+      "stats": {
+        "hp": 80,
+        "atk": 145,
+        "def": 150,
+        "spa": 105,
+        "spd": 110,
+        "spe": 110
+      },
+      "abilities": [
+        "かたいツメ",
+        "かたいツメ"
+      ],
+      "moves_mentioned": [
+        "バレットパンチ"
+      ]
+    },
+    {
+      "rank": 24,
+      "name": "エースバーン",
+      "types": [
+        "fire"
+      ],
+      "stats": {
+        "hp": 80,
+        "atk": 116,
+        "def": 75,
+        "spa": 65,
+        "spd": 75,
+        "spe": 119
+      },
+      "abilities": [
+        "もうか",
+        "リベロ",
+        "リベロ"
+      ],
+      "moves_mentioned": [
+        "とんぼがえり"
+      ]
+    },
+    {
+      "rank": 25,
       "name": "ザングース",
       "types": [
         "normal"
@@ -524,61 +578,6 @@
         "どくぼうそう"
       ],
       "moves_mentioned": []
-    },
-    {
-      "rank": 23,
-      "name": "ゲッコウガ(きずなへんげ)",
-      "types": [],
-      "stats": {},
-      "abilities": [],
-      "moves_mentioned": []
-    },
-    {
-      "rank": 24,
-      "name": "セグレイブ",
-      "types": [
-        "dragon",
-        "ice"
-      ],
-      "stats": {
-        "hp": 115,
-        "atk": 145,
-        "def": 92,
-        "spa": 75,
-        "spd": 86,
-        "spe": 87
-      },
-      "abilities": [
-        "ねつこうかん",
-        "アイスボディ"
-      ],
-      "moves_mentioned": [
-        "つるぎのまい",
-        "りゅうのまい"
-      ]
-    },
-    {
-      "rank": 25,
-      "name": "ギルガルド",
-      "types": [
-        "steel",
-        "ghost"
-      ],
-      "stats": {
-        "hp": 60,
-        "atk": 50,
-        "def": 140,
-        "spa": 50,
-        "spd": 140,
-        "spe": 60
-      },
-      "abilities": [
-        "バトルスイッチ",
-        "バトルスイッチ"
-      ],
-      "moves_mentioned": [
-        "キングシールド"
-      ]
     },
     {
       "rank": 50,
@@ -7213,7 +7212,7 @@
     }
   ],
   "pokedb_debug": {
-    "singles_html_len": 264187,
+    "singles_html_len": 265842,
     "has_tr": 0,
     "has_pokemon_show_link": 235,
     "has_table": 0,
