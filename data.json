@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:07:57Z",
+  "updated_at": "2027-01-01T14:44:41Z",
   "source": "yakkun.com + champs.pokedb.tokyo",
   "format": "singles",
   "pokemon": [
@@ -7217,7 +7217,7 @@
     }
   ],
   "pokedb_debug": {
-    "singles_html_len": 265848,
+    "singles_html_len": 265853,
     "has_tr": 0,
     "has_pokemon_show_link": 235,
     "has_table": 0,
